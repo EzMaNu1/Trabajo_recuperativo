@@ -1,6 +1,6 @@
 package com.example.sistema_inventario3.model;
 
-public abstract class Producto {
+public abstract class Producto implements Identificable {
 
     private int idProducto;
     private String nombre;
@@ -59,4 +59,14 @@ public abstract class Producto {
     public abstract   String obtenerTipo();
 
     public abstract  double calcularValorInventario();
+
+    @Override
+    public int obtenerId() {
+        return idProducto;
+    }
+
+    @Override
+    public String toString() {
+        return nombre;
+    }
 }

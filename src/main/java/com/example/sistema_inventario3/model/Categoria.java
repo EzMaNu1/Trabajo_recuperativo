@@ -39,6 +39,11 @@ public class Categoria implements Identificable{
 
     @Override
     public int obtenerId() {
-        return 0;
+        return id_Categoria;
+    }
+
+    @Override
+    public String toString() {
+        return nombre;
     }
 }
